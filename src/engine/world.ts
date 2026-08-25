@@ -1,4 +1,4 @@
-export type WorldId = "shawn" | "kairui" | "unified";
+export type WorldId = "shawn" | "kairui" | "ascent" | "unified";
 
 export type WorldRouteMode = "explore" | "build";
 
